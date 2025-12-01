@@ -1,0 +1,7 @@
+# requirements.txt
+
+# Used for the real-time connection to the Binance WebSocket
+websocket-client>=1.2.0
+
+# Used for publishing messages to Google Cloud Pub/Sub
+google-cloud-pubsub
